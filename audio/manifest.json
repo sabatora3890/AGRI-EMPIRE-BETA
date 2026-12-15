@@ -1,0 +1,300 @@
+{
+ "bgm": {
+  "title": {
+   "label": "タイトル",
+   "sec": 53.33
+  },
+  "start": {
+   "label": "ゲーム開始",
+   "sec": 38.4
+  },
+  "spring": {
+   "label": "春",
+   "sec": 40.0
+  },
+  "summer": {
+   "label": "夏",
+   "sec": 32.54
+  },
+  "autumn": {
+   "label": "秋",
+   "sec": 45.71
+  },
+  "winter": {
+   "label": "冬",
+   "sec": 60.0
+  },
+  "stock": {
+   "label": "株式市場",
+   "sec": 30.0
+  },
+  "bank": {
+   "label": "銀行・経営",
+   "sec": 43.64
+  },
+  "negotiate": {
+   "label": "交渉",
+   "sec": 36.92
+  },
+  "mna": {
+   "label": "企業買収",
+   "sec": 35.56
+  },
+  "crisis": {
+   "label": "災害・経営危機",
+   "sec": 40.0
+  },
+  "recover": {
+   "label": "経営再建",
+   "sec": 38.4
+  },
+  "final": {
+   "label": "最終年度",
+   "sec": 33.1
+  },
+  "win": {
+   "label": "優勝",
+   "sec": 30.97
+  },
+  "lose": {
+   "label": "敗北・終了",
+   "sec": 56.47
+  }
+ },
+ "sfx": {
+  "plant": {
+   "cat": "farm",
+   "label": "種まき・植え付け",
+   "sec": 0.5
+  },
+  "harvest": {
+   "cat": "farm",
+   "label": "収穫",
+   "sec": 0.9
+  },
+  "plow": {
+   "cat": "farm",
+   "label": "耕す",
+   "sec": 0.6
+  },
+  "water": {
+   "cat": "farm",
+   "label": "水やり・潅水",
+   "sec": 0.8
+  },
+  "fertilize": {
+   "cat": "farm",
+   "label": "肥料まき",
+   "sec": 0.65
+  },
+  "spray": {
+   "cat": "farm",
+   "label": "防除・散布",
+   "sec": 0.6
+  },
+  "tractor": {
+   "cat": "farm",
+   "label": "トラクター",
+   "sec": 0.9
+  },
+  "ship": {
+   "cat": "farm",
+   "label": "出荷・トラック",
+   "sec": 0.95
+  },
+  "storage": {
+   "cat": "farm",
+   "label": "貯蔵・倉庫",
+   "sec": 0.7
+  },
+  "greenhouse": {
+   "cat": "farm",
+   "label": "ハウス建設",
+   "sec": 0.93
+  },
+  "stock_buy": {
+   "cat": "biz",
+   "label": "株を買う",
+   "sec": 0.7
+  },
+  "stock_sell": {
+   "cat": "biz",
+   "label": "株を売る",
+   "sec": 0.8
+  },
+  "price_up": {
+   "cat": "biz",
+   "label": "株価上昇",
+   "sec": 0.54
+  },
+  "price_down": {
+   "cat": "biz",
+   "label": "株価下落",
+   "sec": 0.67
+  },
+  "loan": {
+   "cat": "biz",
+   "label": "借入",
+   "sec": 0.7
+  },
+  "repay": {
+   "cat": "biz",
+   "label": "返済",
+   "sec": 0.75
+  },
+  "coin": {
+   "cat": "biz",
+   "label": "入金・コイン",
+   "sec": 0.8
+  },
+  "dividend": {
+   "cat": "biz",
+   "label": "配当",
+   "sec": 0.82
+  },
+  "bid": {
+   "cat": "duel",
+   "label": "入札",
+   "sec": 0.4
+  },
+  "bid_lost": {
+   "cat": "duel",
+   "label": "競り負け",
+   "sec": 0.6
+  },
+  "deal_offer": {
+   "cat": "duel",
+   "label": "取引を申し込む",
+   "sec": 0.5
+  },
+  "deal_ok": {
+   "cat": "duel",
+   "label": "取引成立",
+   "sec": 0.82
+  },
+  "deal_no": {
+   "cat": "duel",
+   "label": "取引辞退",
+   "sec": 0.55
+  },
+  "chat": {
+   "cat": "duel",
+   "label": "チャット着信",
+   "sec": 0.4
+  },
+  "contract": {
+   "cat": "duel",
+   "label": "契約締結",
+   "sec": 1.1
+  },
+  "acquire": {
+   "cat": "duel",
+   "label": "企業買収",
+   "sec": 1.28
+  },
+  "season": {
+   "cat": "event",
+   "label": "季節の切り替わり",
+   "sec": 1.8
+  },
+  "storm": {
+   "cat": "event",
+   "label": "台風・嵐",
+   "sec": 1.3
+  },
+  "flood": {
+   "cat": "event",
+   "label": "洪水・長雨",
+   "sec": 1.3
+  },
+  "drought": {
+   "cat": "event",
+   "label": "干ばつ・猛暑",
+   "sec": 1.3
+  },
+  "festival": {
+   "cat": "event",
+   "label": "祭り・収穫祭",
+   "sec": 1.4
+  },
+  "news": {
+   "cat": "event",
+   "label": "ニュース",
+   "sec": 0.6
+  },
+  "click": {
+   "cat": "ui",
+   "label": "決定・クリック",
+   "sec": 0.06
+  },
+  "tab": {
+   "cat": "ui",
+   "label": "画面切替",
+   "sec": 0.2
+  },
+  "open": {
+   "cat": "ui",
+   "label": "窓を開く",
+   "sec": 0.15
+  },
+  "close": {
+   "cat": "ui",
+   "label": "窓を閉じる",
+   "sec": 0.13
+  },
+  "error": {
+   "cat": "ui",
+   "label": "エラー・できない",
+   "sec": 0.4
+  },
+  "goal": {
+   "cat": "result",
+   "label": "目標達成",
+   "sec": 1.4
+  },
+  "levelup": {
+   "cat": "result",
+   "label": "レベルアップ",
+   "sec": 1.2
+  },
+  "fanfare": {
+   "cat": "result",
+   "label": "称号・ファンファーレ",
+   "sec": 1.7
+  }
+ },
+ "amb": {
+  "birds": {
+   "label": "小鳥(春・朝)",
+   "sec": 21.0
+  },
+  "wind": {
+   "label": "そよ風",
+   "sec": 19.0
+  },
+  "wind_cold": {
+   "label": "冬の風",
+   "sec": 19.0
+  },
+  "rain": {
+   "label": "雨",
+   "sec": 19.0
+  },
+  "storm_rain": {
+   "label": "豪雨",
+   "sec": 19.0
+  },
+  "cicada": {
+   "label": "セミ(夏)",
+   "sec": 19.0
+  },
+  "crickets": {
+   "label": "虫の声(秋)",
+   "sec": 19.0
+  },
+  "thunder": {
+   "label": "雷(単発)",
+   "sec": 7.0
+  }
+ }
+}

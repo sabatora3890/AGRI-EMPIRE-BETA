@@ -1,0 +1,14 @@
+# Render の Blueprint。GitHubにこのフォルダ一式を置き、Renderで「New > Blueprint」から読み込みます。
+services:
+  - type: web
+    name: agri-empire
+    runtime: node
+    plan: free            # 無料枠: 15分アクセスがないと停止し、再起動でランキングと進行中の部屋は消えます
+    buildCommand: "echo no build"
+    startCommand: node server/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: AGRI_DATA
+        value: /tmp/agri-data
+      - key: NODE_VERSION
+        value: "22"

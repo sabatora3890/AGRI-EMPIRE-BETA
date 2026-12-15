@@ -1,0 +1,8 @@
+{
+  "name": "agri-empire-online",
+  "version": "9.0.0",
+  "private": true,
+  "description": "AGRI EMPIRE online match server (no external dependencies)",
+  "scripts": { "start": "node server/server.js", "test": "node tests/test_online.js" },
+  "engines": { "node": ">=20" }
+}
