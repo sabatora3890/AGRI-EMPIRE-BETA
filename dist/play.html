@@ -1,3 +1,8 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AGRI EMPIRE</title>
 <meta name="claude:search" content="農業経営シミュレーションゲーム。1人対BOT3人の4人対戦で、作付け・設備・農地・株式・企業買収・地域交流を選びながら3年または5年で純資産を競う。横向きのスマホで遊べる試遊版。">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -359,7 +364,19 @@ td.me{background:#4a4318}
 .chk{display:flex;gap:6px;align-items:center;font-size:12px}.cfil .pill{cursor:pointer}
 @media (max-height:440px){.assist .plans{grid-template-columns:repeat(4,1fr)}.plan{min-height:70px;padding:5px}.plan small{display:none}}
 .dbadge .sh{display:none}@media (max-width:520px){.dbadge .lg{display:none}.dbadge .sh{display:inline}}
+/* Mobile viewport compatibility */
+@media (orientation:portrait) and (max-width:700px){
+ .title{align-items:safe center;padding:16px max(12px,env(safe-area-inset-right)) 16px max(12px,env(safe-area-inset-left))}
+ .title .in{grid-template-columns:minmax(0,1fr);gap:12px}
+ #body{flex-direction:column-reverse}#rail{flex-direction:row;width:100%;overflow-x:auto;overflow-y:hidden}.nav{flex:1 0 44px;min-width:44px}
+ #app{padding-left:max(8px,env(safe-area-inset-left));padding-right:max(8px,env(safe-area-inset-right))}
+ .assist .plans{grid-template-columns:repeat(2,minmax(0,1fr))}.seg{flex-wrap:wrap}.seg button{min-width:0}.mseg button{flex:1 1 40%}
+ .logo{font-size:clamp(24px,7vw,34px)}
+}
+@supports(height:100dvh){#app{height:100dvh}}
 </style>
+</head>
+<body>
 <div id="app"><div id="hud"></div><div id="opps"></div><div id="body"><nav id="rail"></nav><main id="main"></main></div></div>
 <div id="modal"></div><div id="toast"></div><div id="fx"></div><div id="title" class="title"></div><div id="coach" class="coach"></div>
 <script>
@@ -3096,3 +3113,5 @@ S.mf=S.mf||'all';Object.assign(H,{mf13:d=>{S.mf=d.k;render()}});
 if(!m&&S.phase==='title')showTitle();
 
 </script>
+</body>
+</html>
